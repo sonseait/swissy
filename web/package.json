@@ -1,0 +1,35 @@
+{
+  "name": "swissy-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hugeicons/core-free-icons": "^4.0.0",
+    "@hugeicons/react": "^1.1.0",
+    "@mantine/core": "10.0.0-alpha.0",
+    "@mantine/hooks": "10.0.0-alpha.0",
+    "@mantine/notifications": "10.0.0-alpha.0",
+    "dompurify": "^3.2.5",
+    "highlight.js": "^11.11.1",
+    "js-yaml": "^4.1.0",
+    "marked": "^15.0.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sql-formatter": "^15.6.2"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

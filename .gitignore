@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+bin/
+data/
+web/node_modules/
+internal/web/dist/*
+!internal/web/dist/.gitkeep
